@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fastest Delivery</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: radial-gradient(circle at top, #123b5f, #081521);
+    color: #fff;
+    text-align: center;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* الشعار */
+.logo img {
+    width: 350px;
+    margin: 0 auto 20px;
+    filter: drop-shadow(0 10px 25px rgba(0,0,0,0.5));
+}
+
+/* زر اطلب الآن (نفس الستايل العام) */
+.order-btn {
+    margin: 15px auto 25px;
+    padding: 12px 30px;
+    background: #122b45;
+    color: #fff;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.order-btn:hover {
+    background: #1f4e7a;
+}
+
+/* الأقسام */
+.section {
+    margin: 20px 0;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.icon {
+    width: 65px;
+    height: 65px;
+    background: #122b45;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+/* زر اطلب الآن – برتقالي ناري */ 
+.order-btn {     margin: 15px auto 25px;     padding: 12px 30px;   
+      background: linear-gradient(135deg, #e3990f, #ff3d00);  
+         color: #fff;    
+          border-radius: 30px;    
+          text-decoration: none; 
+              font-size: 16px; 
+              transition: 0.3s;   
+                box-shadow: 0 8px 20px rgba(255, 90, 0, 0.5); } 
+                 .order-btn:hover {     background: linear-gradient(135deg, #f39d48, #ff4d1a);
+                         transform: scale(1.05);  
+                            box-shadow: 0 12px 25px rgba(255, 100, 0, 0.7); }
+.icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #fff;
+    font-size: 30px;
+}
+
+/* الحلقة الذهبية */
+.icon::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 3px solid transparent;
+    background:
+        linear-gradient(#081521, #081521) padding-box,
+        linear-gradient(135deg, #ffcc33, #ff9900, #ffcc33) border-box;
+    box-shadow: 0 0 18px rgba(255, 170, 40, 0.6);
+    transition: 0.3s;
+}
+
+/* الدائرة الداخلية */
+.icon i {
+    z-index: 1;
+}
+
+/* hover */
+.icon:hover::before {
+    box-shadow: 0 0 28px rgba(255, 180, 60, 0.9);
+    transform: scale(1.08);
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.label {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.subtitle {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- الشعار -->
+    <div class="logo">
+        <img src="log.png" alt="Fastest Delivery Logo">
+    </div>
+
+    
+
+    <!-- أيقونات التواصل -->
+    <div class="section">
+        <div class="subtitle">تابعنا على</div>
+        <div class="icons">
+            <a href="https://wa.me/967730752257" class="icon">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+
+            <a href="https://www.facebook.com/share/1AD61xYfwm/" class="icon">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="https://www.instagram.com/fast_delivery778?igsh=cWphbmoyNGtxeXNx" class="icon">
+                <i class="fab fa-instagram"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- أيقونات الاتصال -->
+    <div class="section">
+        <div class="subtitle">تواصل معنا</div>
+        <div class="icons">
+
+            <div class="contact">
+                <a href="tel:+967778320641" class="icon">
+                    <i class="fas fa-phone"></i>
+                </a>
+                <div class="label">اتصل بنا</div>
+            </div>
+
+            <div class="contact">
+                <a href="tel:+967778320641" class="icon">
+                    <i class="fas fa-headset"></i>
+                </a>
+                <div class="label">الشكاوي</div>
+            </div>
+
+        </div>
+    </div>
+<!-- زر اطلب الآن -->
+    <a href="https://wa.me/967730752257" class="order-btn">
+        اطلب الآن
+    </a>
+</div>
+
+</body>
+</html>
